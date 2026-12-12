@@ -1,0 +1,24 @@
+{
+  "test_id": "api-happy-path",
+  "status": "PASS",
+  "first_mismatch": null,
+  "steps": [
+    {
+      "step": 1,
+      "action": "start",
+      "expected": "IN_PROGRESS",
+      "actual": "IN_PROGRESS",
+      "status": "PASS"
+    },
+    {
+      "step": 2,
+      "action": "complete",
+      "expected": "DONE",
+      "actual": "DONE",
+      "status": "PASS"
+    }
+  ],
+  "run_id": "20261211T190254318934Z",
+  "finished_at": "2026-12-11T19:02:54.318934+00:00",
+  "report_file": "api-happy-path-20261211T190254318934Z.json"
+}

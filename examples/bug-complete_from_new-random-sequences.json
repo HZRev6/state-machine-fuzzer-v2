@@ -1,0 +1,629 @@
+{
+  "test_id": "random-api-sequences",
+  "status": "FAIL",
+  "seed": 42,
+  "sequence_count": 10,
+  "sequence_length": 6,
+  "summary": {
+    "PASS": 6,
+    "FAIL": 4
+  },
+  "first_failing_sequence": 4,
+  "sequences": [
+    {
+      "sequence": 1,
+      "status": "PASS",
+      "actions": [
+        "start",
+        "start",
+        "complete",
+        "start",
+        "start",
+        "start"
+      ],
+      "first_failure": null,
+      "minimal_reproducer": null,
+      "steps": [
+        {
+          "step": 1,
+          "action": "start",
+          "from": "NEW",
+          "http_status": 200,
+          "expected": "IN_PROGRESS",
+          "actual": "IN_PROGRESS",
+          "result": "transitioned",
+          "status": "PASS"
+        },
+        {
+          "step": 2,
+          "action": "start",
+          "from": "IN_PROGRESS",
+          "http_status": 409,
+          "expected": "IN_PROGRESS",
+          "actual": "IN_PROGRESS",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 3,
+          "action": "complete",
+          "from": "IN_PROGRESS",
+          "http_status": 200,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "transitioned",
+          "status": "PASS"
+        },
+        {
+          "step": 4,
+          "action": "start",
+          "from": "DONE",
+          "http_status": 409,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 5,
+          "action": "start",
+          "from": "DONE",
+          "http_status": 409,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 6,
+          "action": "start",
+          "from": "DONE",
+          "http_status": 409,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "rejected",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "sequence": 2,
+      "status": "PASS",
+      "actions": [
+        "start",
+        "start",
+        "complete",
+        "start",
+        "start",
+        "start"
+      ],
+      "first_failure": null,
+      "minimal_reproducer": null,
+      "steps": [
+        {
+          "step": 1,
+          "action": "start",
+          "from": "NEW",
+          "http_status": 200,
+          "expected": "IN_PROGRESS",
+          "actual": "IN_PROGRESS",
+          "result": "transitioned",
+          "status": "PASS"
+        },
+        {
+          "step": 2,
+          "action": "start",
+          "from": "IN_PROGRESS",
+          "http_status": 409,
+          "expected": "IN_PROGRESS",
+          "actual": "IN_PROGRESS",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 3,
+          "action": "complete",
+          "from": "IN_PROGRESS",
+          "http_status": 200,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "transitioned",
+          "status": "PASS"
+        },
+        {
+          "step": 4,
+          "action": "start",
+          "from": "DONE",
+          "http_status": 409,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 5,
+          "action": "start",
+          "from": "DONE",
+          "http_status": 409,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 6,
+          "action": "start",
+          "from": "DONE",
+          "http_status": 409,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "rejected",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "sequence": 3,
+      "status": "PASS",
+      "actions": [
+        "start",
+        "start",
+        "start",
+        "start",
+        "complete",
+        "start"
+      ],
+      "first_failure": null,
+      "minimal_reproducer": null,
+      "steps": [
+        {
+          "step": 1,
+          "action": "start",
+          "from": "NEW",
+          "http_status": 200,
+          "expected": "IN_PROGRESS",
+          "actual": "IN_PROGRESS",
+          "result": "transitioned",
+          "status": "PASS"
+        },
+        {
+          "step": 2,
+          "action": "start",
+          "from": "IN_PROGRESS",
+          "http_status": 409,
+          "expected": "IN_PROGRESS",
+          "actual": "IN_PROGRESS",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 3,
+          "action": "start",
+          "from": "IN_PROGRESS",
+          "http_status": 409,
+          "expected": "IN_PROGRESS",
+          "actual": "IN_PROGRESS",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 4,
+          "action": "start",
+          "from": "IN_PROGRESS",
+          "http_status": 409,
+          "expected": "IN_PROGRESS",
+          "actual": "IN_PROGRESS",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 5,
+          "action": "complete",
+          "from": "IN_PROGRESS",
+          "http_status": 200,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "transitioned",
+          "status": "PASS"
+        },
+        {
+          "step": 6,
+          "action": "start",
+          "from": "DONE",
+          "http_status": 409,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "rejected",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "sequence": 4,
+      "status": "FAIL",
+      "actions": [
+        "complete",
+        "complete",
+        "start",
+        "start",
+        "complete",
+        "complete"
+      ],
+      "first_failure": {
+        "step": 1,
+        "action": "complete",
+        "from": "NEW",
+        "http_status": 200,
+        "expected": "NEW",
+        "actual": "DONE",
+        "result": "accepted",
+        "status": "FAIL",
+        "detail": "Server accepted a forbidden action with HTTP 200 and the state changed."
+      },
+      "minimal_reproducer": [
+        "complete"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "complete",
+          "from": "NEW",
+          "http_status": 200,
+          "expected": "NEW",
+          "actual": "DONE",
+          "result": "accepted",
+          "status": "FAIL",
+          "detail": "Server accepted a forbidden action with HTTP 200 and the state changed."
+        }
+      ]
+    },
+    {
+      "sequence": 5,
+      "status": "FAIL",
+      "actions": [
+        "complete",
+        "start",
+        "start",
+        "complete",
+        "start",
+        "start"
+      ],
+      "first_failure": {
+        "step": 1,
+        "action": "complete",
+        "from": "NEW",
+        "http_status": 200,
+        "expected": "NEW",
+        "actual": "DONE",
+        "result": "accepted",
+        "status": "FAIL",
+        "detail": "Server accepted a forbidden action with HTTP 200 and the state changed."
+      },
+      "minimal_reproducer": [
+        "complete"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "complete",
+          "from": "NEW",
+          "http_status": 200,
+          "expected": "NEW",
+          "actual": "DONE",
+          "result": "accepted",
+          "status": "FAIL",
+          "detail": "Server accepted a forbidden action with HTTP 200 and the state changed."
+        }
+      ]
+    },
+    {
+      "sequence": 6,
+      "status": "FAIL",
+      "actions": [
+        "complete",
+        "start",
+        "complete",
+        "complete",
+        "complete",
+        "start"
+      ],
+      "first_failure": {
+        "step": 1,
+        "action": "complete",
+        "from": "NEW",
+        "http_status": 200,
+        "expected": "NEW",
+        "actual": "DONE",
+        "result": "accepted",
+        "status": "FAIL",
+        "detail": "Server accepted a forbidden action with HTTP 200 and the state changed."
+      },
+      "minimal_reproducer": [
+        "complete"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "complete",
+          "from": "NEW",
+          "http_status": 200,
+          "expected": "NEW",
+          "actual": "DONE",
+          "result": "accepted",
+          "status": "FAIL",
+          "detail": "Server accepted a forbidden action with HTTP 200 and the state changed."
+        }
+      ]
+    },
+    {
+      "sequence": 7,
+      "status": "FAIL",
+      "actions": [
+        "complete",
+        "start",
+        "complete",
+        "start",
+        "complete",
+        "complete"
+      ],
+      "first_failure": {
+        "step": 1,
+        "action": "complete",
+        "from": "NEW",
+        "http_status": 200,
+        "expected": "NEW",
+        "actual": "DONE",
+        "result": "accepted",
+        "status": "FAIL",
+        "detail": "Server accepted a forbidden action with HTTP 200 and the state changed."
+      },
+      "minimal_reproducer": [
+        "complete"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "action": "complete",
+          "from": "NEW",
+          "http_status": 200,
+          "expected": "NEW",
+          "actual": "DONE",
+          "result": "accepted",
+          "status": "FAIL",
+          "detail": "Server accepted a forbidden action with HTTP 200 and the state changed."
+        }
+      ]
+    },
+    {
+      "sequence": 8,
+      "status": "PASS",
+      "actions": [
+        "start",
+        "start",
+        "start",
+        "start",
+        "complete",
+        "start"
+      ],
+      "first_failure": null,
+      "minimal_reproducer": null,
+      "steps": [
+        {
+          "step": 1,
+          "action": "start",
+          "from": "NEW",
+          "http_status": 200,
+          "expected": "IN_PROGRESS",
+          "actual": "IN_PROGRESS",
+          "result": "transitioned",
+          "status": "PASS"
+        },
+        {
+          "step": 2,
+          "action": "start",
+          "from": "IN_PROGRESS",
+          "http_status": 409,
+          "expected": "IN_PROGRESS",
+          "actual": "IN_PROGRESS",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 3,
+          "action": "start",
+          "from": "IN_PROGRESS",
+          "http_status": 409,
+          "expected": "IN_PROGRESS",
+          "actual": "IN_PROGRESS",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 4,
+          "action": "start",
+          "from": "IN_PROGRESS",
+          "http_status": 409,
+          "expected": "IN_PROGRESS",
+          "actual": "IN_PROGRESS",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 5,
+          "action": "complete",
+          "from": "IN_PROGRESS",
+          "http_status": 200,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "transitioned",
+          "status": "PASS"
+        },
+        {
+          "step": 6,
+          "action": "start",
+          "from": "DONE",
+          "http_status": 409,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "rejected",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "sequence": 9,
+      "status": "PASS",
+      "actions": [
+        "start",
+        "start",
+        "complete",
+        "complete",
+        "complete",
+        "complete"
+      ],
+      "first_failure": null,
+      "minimal_reproducer": null,
+      "steps": [
+        {
+          "step": 1,
+          "action": "start",
+          "from": "NEW",
+          "http_status": 200,
+          "expected": "IN_PROGRESS",
+          "actual": "IN_PROGRESS",
+          "result": "transitioned",
+          "status": "PASS"
+        },
+        {
+          "step": 2,
+          "action": "start",
+          "from": "IN_PROGRESS",
+          "http_status": 409,
+          "expected": "IN_PROGRESS",
+          "actual": "IN_PROGRESS",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 3,
+          "action": "complete",
+          "from": "IN_PROGRESS",
+          "http_status": 200,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "transitioned",
+          "status": "PASS"
+        },
+        {
+          "step": 4,
+          "action": "complete",
+          "from": "DONE",
+          "http_status": 409,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 5,
+          "action": "complete",
+          "from": "DONE",
+          "http_status": 409,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 6,
+          "action": "complete",
+          "from": "DONE",
+          "http_status": 409,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "rejected",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "sequence": 10,
+      "status": "PASS",
+      "actions": [
+        "start",
+        "complete",
+        "complete",
+        "start",
+        "complete",
+        "start"
+      ],
+      "first_failure": null,
+      "minimal_reproducer": null,
+      "steps": [
+        {
+          "step": 1,
+          "action": "start",
+          "from": "NEW",
+          "http_status": 200,
+          "expected": "IN_PROGRESS",
+          "actual": "IN_PROGRESS",
+          "result": "transitioned",
+          "status": "PASS"
+        },
+        {
+          "step": 2,
+          "action": "complete",
+          "from": "IN_PROGRESS",
+          "http_status": 200,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "transitioned",
+          "status": "PASS"
+        },
+        {
+          "step": 3,
+          "action": "complete",
+          "from": "DONE",
+          "http_status": 409,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 4,
+          "action": "start",
+          "from": "DONE",
+          "http_status": 409,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 5,
+          "action": "complete",
+          "from": "DONE",
+          "http_status": 409,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "rejected",
+          "status": "PASS"
+        },
+        {
+          "step": 6,
+          "action": "start",
+          "from": "DONE",
+          "http_status": 409,
+          "expected": "DONE",
+          "actual": "DONE",
+          "result": "rejected",
+          "status": "PASS"
+        }
+      ]
+    }
+  ],
+  "run_id": "20261211T190256634052Z",
+  "finished_at": "2026-12-11T19:02:56.634052+00:00",
+  "report_file": "random-api-sequences-20261211T190256634052Z.json"
+}

@@ -1,0 +1,63 @@
+{
+  "test_id": "api-invalid-transition-sweep",
+  "status": "ERROR",
+  "checked_invalid_transitions": 4,
+  "summary": {
+    "ERROR": 4
+  },
+  "first_failure": {
+    "state": "NEW",
+    "action": "complete",
+    "status": "ERROR",
+    "http_status": 404,
+    "state_before": "NEW",
+    "actual_after": "NEW",
+    "result": "unexpected_status",
+    "detail": "HTTP 404 is not one of [400, 409, 422]. Check the endpoint path, authentication, or add the code to rejected_statuses if it is the intended rejection."
+  },
+  "cases": [
+    {
+      "state": "NEW",
+      "action": "complete",
+      "status": "ERROR",
+      "http_status": 404,
+      "state_before": "NEW",
+      "actual_after": "NEW",
+      "result": "unexpected_status",
+      "detail": "HTTP 404 is not one of [400, 409, 422]. Check the endpoint path, authentication, or add the code to rejected_statuses if it is the intended rejection."
+    },
+    {
+      "state": "IN_PROGRESS",
+      "action": "start",
+      "status": "ERROR",
+      "http_status": 404,
+      "state_before": "IN_PROGRESS",
+      "actual_after": "IN_PROGRESS",
+      "result": "unexpected_status",
+      "detail": "HTTP 404 is not one of [400, 409, 422]. Check the endpoint path, authentication, or add the code to rejected_statuses if it is the intended rejection."
+    },
+    {
+      "state": "DONE",
+      "action": "start",
+      "status": "ERROR",
+      "http_status": 404,
+      "state_before": "DONE",
+      "actual_after": "DONE",
+      "result": "unexpected_status",
+      "detail": "HTTP 404 is not one of [400, 409, 422]. Check the endpoint path, authentication, or add the code to rejected_statuses if it is the intended rejection."
+    },
+    {
+      "state": "DONE",
+      "action": "complete",
+      "status": "ERROR",
+      "http_status": 404,
+      "state_before": "DONE",
+      "actual_after": "DONE",
+      "result": "unexpected_status",
+      "detail": "HTTP 404 is not one of [400, 409, 422]. Check the endpoint path, authentication, or add the code to rejected_statuses if it is the intended rejection."
+    }
+  ],
+  "run_id": "20261211T190257076561Z",
+  "finished_at": "2026-12-11T19:02:57.076561+00:00",
+  "report_file": "api-invalid-transition-sweep-20261211T190257076561Z.json"
+}

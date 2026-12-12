@@ -1,0 +1,40 @@
+{
+  "base_url": "http://127.0.0.1:8001/",
+  "create": {
+    "method": "POST",
+    "path": "/tasks",
+    "body": {
+      "title": "fuzzer practice task"
+    }
+  },
+  "id_pointer": "/id",
+  "state": {
+    "method": "GET",
+    "path": "/tasks/{id}",
+    "body": null
+  },
+  "state_pointer": "/status",
+  "actions": {
+    "start": {
+      "method": "POST",
+      "path": "/tasks/{id}/start",
+      "body": null
+    },
+    "complete": {
+      "method": "POST",
+      "path": "/tasks/{id}/complete",
+      "body": null
+    }
+  },
+  "cleanup": {
+    "method": "DELETE",
+    "path": "/tasks/{id}",
+    "body": null
+  },
+  "rejected_statuses": [
+    400,
+    409,
+    422
+  ],
+  "timeout": 10.0
+}

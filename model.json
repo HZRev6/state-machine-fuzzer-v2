@@ -1,0 +1,9 @@
+{
+  "initial_state": "NEW",
+  "states": ["NEW", "IN_PROGRESS", "DONE"],
+  "actions": ["start", "complete"],
+  "valid_transitions": [
+    {"from": "NEW", "action": "start", "to": "IN_PROGRESS"},
+    {"from": "IN_PROGRESS", "action": "complete", "to": "DONE"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "openapi": "3.1.0",
+  "info": {"title": "Practice Tasks API", "version": "1.0.0"},
+  "paths": {
+    "/health": {"get": {"operationId": "health", "summary": "Check that the demo API is running", "responses": {"200": {"description": "API is healthy"}}}},
+    "/tasks": {
+      "get": {"operationId": "listTasks", "summary": "List tasks", "responses": {"200": {"description": "Task list"}}},
+      "post": {"operationId": "createTask", "summary": "Create a task", "requestBody": {"required": true, "content": {"application/json": {"schema": {"type": "object", "required": ["title"], "properties": {"title": {"type": "string"}}}}}}, "responses": {"201": {"description": "Created"}}}
+    },
+    "/tasks/{task_id}": {
+      "get": {"operationId": "getTask", "summary": "Read a task", "parameters": [{"name": "task_id", "in": "path", "required": true, "schema": {"type": "integer"}}], "responses": {"200": {"description": "Task details"}, "404": {"description": "Not found"}}}
+    },
+    "/tasks/{task_id}/start": {"post": {"operationId": "startTask", "summary": "Move NEW to IN_PROGRESS", "responses": {"200": {"description": "Started"}, "409": {"description": "Invalid state transition"}}}},
+    "/tasks/{task_id}/complete": {"post": {"operationId": "completeTask", "summary": "Move IN_PROGRESS to DONE", "responses": {"200": {"description": "Completed"}, "409": {"description": "Invalid state transition"}}}}
+  }
+}
